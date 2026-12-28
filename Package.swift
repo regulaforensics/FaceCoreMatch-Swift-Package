@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FaceCoreMatchStage",
-            url: "https://pods.regulaforensics.com/Stage/FaceCoreMatchStage/8.6.2995/FaceCoreMatchStage-8.6.2995.zip",
-            checksum: "53f093ebca2c8dffb5a01d4d816760af55f872b221fc92a77d63143ab93f1159"),
+            url: "https://pods.regulaforensics.com/Stage/FaceCoreMatchStage/8.6.3000/FaceCoreMatchStage-8.6.3000.zip",
+            checksum: "a473a9c318766bb35bc970f435abdd8d8db2499b27f922b61792dc05c3f64014"),
     ]
 )
